@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nailed It AI Deck Estimator | Instant Professional Quotes</title>
+<meta name="description" content="Get an instant, professional AI-powered deck estimate. Lead generator for Nailed It Construction.">
+<style>
+  :root {
+    --primary: #1a5f3f;
+    --accent: #ff6b35;
+    --dark: #0f2a1e;
+    --light: #f8f9fa;
+    --gray: #6c757d;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; background: linear-gradient(135deg, #0f2a1e 0%, #1a5f3f 100%); color: #333; min-height: 100vh; }
+  .container { max-width: 1100px; margin: 0 auto; padding: 20px; }
+  header { text-align: center; color: white; padding: 40px 20px 20px; }
+  header h1 { font-size: 2.8rem; margin-bottom: 10px; text-shadow: 2px 2px 4px rgba(0,0,0,0.3); }
+  header p { font-size: 1.2rem; opacity: 0.9; }
+  .card { background: white; border-radius: 16px; padding: 30px; box-shadow: 0 20px 40px rgba(0,0,0,0.2); margin: 20px 0; }
+  .form-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; }
+  label { display: block; font-weight: 600; margin-bottom: 6px; color: var(--dark); }
+  input, select, textarea { width: 100%; padding: 12px; border: 2px solid #e0e0e0; border-radius: 8px; font-size: 1rem; transition: border 0.2s; }
+  input:focus, select:focus { outline: none; border-color: var(--primary); }
+  .btn { background: var(--accent); color: white; border: none; padding: 16px 32px; font-size: 1.1rem; font-weight: 700; border-radius: 10px; cursor: pointer; width: 100%; transition: all 0.2s; text-transform: uppercase; letter-spacing: 1px; }
+  .btn:hover { background: #e55a2b; transform: translateY(-2px); box-shadow: 0 8px 20px rgba(255,107,53,0.3); }
+  .results { display: none; }
+  .results.show { display: block; }
+  .price-box { background: linear-gradient(135deg, var(--primary), #2d8a5e); color: white; padding: 30px; border-radius: 12px; text-align: center; margin: 20px 0; }
+  .price-box .big { font-size: 3.5rem; font-weight: 800; }
+  .breakdown { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 15px; margin: 20px 0; }
+  .breakdown div { background: #f8f9fa; padding: 15px; border-radius: 8px; text-align: center; }
+  .upsell { background: #fff3e0; border-left: 5px solid var(--accent); padding: 15px; margin: 10px 0; border-radius: 0 8px 8px 0; }
+  .lead-form { background: #f0f8f4; padding: 20px; border-radius: 12px; margin-top: 20px; }
+  footer { text-align: center; color: rgba(255,255,255,0.7); padding: 30px; font-size: 0.9rem; }
+  .badge { background: var(--accent); color: white; padding: 4px 12px; border-radius: 20px; font-size: 0.8rem; font-weight: bold; }
+  @media print { .no-print { display: none; } body { background: white; } .card { box-shadow: none; } }
+</style>
+</head>
+<body>
+<div class="container">
+  <header>
+    <div class="badge">DAY 1 OF 30 • AI TOOL FACTORY</div>
+    <h1>🔥 NAILED IT AI ESTIMATOR</h1>
+    <p>Instant Professional Deck Quotes • Capture Leads • Close More Jobs</p>
+  </header>
+
+  <div class="card">
+    <h2 style="margin-bottom: 20px; color: var(--primary);">Build Your Estimate in 60 Seconds</h2>
+    <form id="estimatorForm" class="form-grid">
+      <div>
+        <label>Deck Length (ft)</label>
+        <input type="number" id="length" min="4" max="60" value="16" required>
+      </div>
+      <div>
+        <label>Deck Width (ft)</label>
+        <input type="number" id="width" min="4" max="40" value="12" required>
+      </div>
+      <div>
+        <label>Height Above Grade</label>
+        <select id="height">
+          <option value="0">Ground Level (0-2 ft)</option>
+          <option value="1" selected>Standard (2-6 ft)</option>
+          <option value="2">Elevated (6-12 ft)</option>
+          <option value="3">High (12+ ft)</option>
+        </select>
+      </div>
+      <div>
+        <label>Decking Material</label>
+        <select id="material">
+          <option value="wood">Pressure-Treated Wood</option>
+          <option value="cedar">Cedar</option>
+          <option value="composite" selected>Composite (Trex/TimberTech)</option>
+          <option value="premium">Premium Composite / PVC</option>
+        </select>
+      </div>
+      <div>
+        <label>Railing Style</label>
+        <select id="railing">
+          <option value="none">No Railing</option>
+          <option value="wood" selected>Wood Railing</option>
+          <option value="composite">Composite Railing</option>
+          <option value="cable">Cable / Modern</option>
+          <option value="glass">Glass Panel</option>
+        </select>
+      </div>
+      <div>
+        <label>Stairs / Steps</label>
+        <select id="stairs">
+          <option value="0">None</option>
+          <option value="1" selected>Standard Stairs</option>
+          <option value="2">Wide / Multi-Level Stairs</option>
+        </select>
+      </div>
+      <div>
+        <label>Your Name</label>
+        <input type="text" id="name" placeholder="Full Name" required>
+      </div>
+      <div>
+        <label>Email</label>
+        <input type="email" id="email" placeholder="you@email.com" required>
+      </div>
+      <div>
+        <label>Phone</label>
+        <input type="tel" id="phone" placeholder="(555) 123-4567" required>
+      </div>
+      <div style="grid-column: 1 / -1;">
+        <label>Project Notes / Special Requests</label>
+        <textarea id="notes" rows="2" placeholder="Hot tub area, lighting, pergola, etc."></textarea>
+      </div>
+    </form>
+    <button class="btn no-print" onclick="calculateEstimate()" style="margin-top: 20px;">🚀 GENERATE AI ESTIMATE NOW</button>
+  </div>
+
+  <div id="results" class="card results">
+    <div class="price-box">
+      <div style="font-size: 1.2rem; opacity: 0.9;">ESTIMATED PROJECT INVESTMENT</div>
+      <div class="big" id="totalPrice">$0</div>
+      <div id="sqftPrice">$0 per sq ft</div>
+    </div>
+
+    <div class="breakdown">
+      <div><strong>Square Footage</strong><br><span id="sqft">0</span> sq ft</div>
+      <div><strong>Materials</strong><br><span id="materialsCost">$0</span></div>
+      <div><strong>Labor & Install</strong><br><span id="laborCost">$0</span></div>
+      <div><strong>Railing & Stairs</strong><br><span id="extrasCost">$0</span></div>
+    </div>
+
+    <h3 style="color: var(--primary); margin: 20px 0 10px;">🤖 AI Recommendations</h3>
+    <div id="aiRecommendations"></div>
+
+    <div class="upsell">
+      <strong>💡 UPSELL OPPORTUNITY:</strong> Add low-voltage lighting package (+$1,200–$2,800) or built-in benches/planters for higher ticket.
+    </div>
+
+    <div class="lead-form no-print">
+      <h3>📞 Lock This Estimate & Schedule Free On-Site Measure</h3>
+      <p style="margin: 10px 0;">We'll send this professional quote to your inbox and follow up within 24 hours.</p>
+      <button class="btn" onclick="submitLead()">SEND MY FREE QUOTE + BOOK MEASURE</button>
+      <p style="font-size: 0.85rem; color: var(--gray); margin-top: 10px;">No obligation. Nailed It Construction • Licensed & Insured</p>
+    </div>
+
+    <button class="btn no-print" onclick="window.print()" style="background: var(--primary); margin-top: 15px;">🖨️ PRINT / SAVE QUOTE</button>
+  </div>
+</div>
+
+<footer>
+  <p>© 2026 Nailed It Construction • AI Estimator Tool #1 of 30 • Built for Maximum Revenue</p>
+  <p style="margin-top: 5px;">Powered by the 30-Day Tool Factory</p>
+</footer>
+
+<script>
+const pricing = {
+  wood: { base: 32, name: "Pressure-Treated Wood" },
+  cedar: { base: 42, name: "Cedar" },
+  composite: { base: 55, name: "Composite" },
+  premium: { base: 68, name: "Premium Composite/PVC" }
+};
+
+const heightMultipliers = [1.0, 1.15, 1.35, 1.6];
+const railingCosts = { none: 0, wood: 18, composite: 28, cable: 35, glass: 55 }; // per linear ft
+const stairCosts = [0, 1800, 3200];
+
+function calculateEstimate() {
+  const length = parseFloat(document.getElementById('length').value) || 0;
+  const width = parseFloat(document.getElementById('width').value) || 0;
+  const height = parseInt(document.getElementById('height').value);
+  const material = document.getElementById('material').value;
+  const railing = document.getElementById('railing').value;
+  const stairs = parseInt(document.getElementById('stairs').value);
+  const notes = document.getElementById('notes').value;
+
+  const sqft = length * width;
+  if (sqft < 20) { alert('Please enter realistic dimensions.'); return; }
+
+  const baseRate = pricing[material].base * heightMultipliers[height];
+  let materials = sqft * (baseRate * 0.45);
+  let labor = sqft * (baseRate * 0.40);
+  const perimeter = 2 * (length + width);
+  const railingCost = perimeter * railingCosts[railing];
+  const stairCost = stairCosts[stairs];
+  const extras = railingCost + stairCost + (sqft > 300 ? 800 : 0); // permit allowance
+
+  const subtotal = materials + labor + extras;
+  const total = Math.round(subtotal * 1.15); // 15% overhead/profit baked in
+  const perSqft = Math.round(total / sqft);
+
+  document.getElementById('sqft').textContent = sqft.toLocaleString();
+  document.getElementById('materialsCost').textContent = '$' + Math.round(materials).toLocaleString();
+  document.getElementById('laborCost').textContent = '$' + Math.round(labor).toLocaleString();
+  document.getElementById('extrasCost').textContent = '$' + Math.round(extras).toLocaleString();
+  document.getElementById('totalPrice').textContent = '$' + total.toLocaleString();
+  document.getElementById('sqftPrice').textContent = '$' + perSqft + ' per sq ft';
+
+  // AI Recommendations
+  let recs = `<div class="upsell"><strong>✅ Recommended:</strong> ${pricing[material].name} with ${railing === 'none' ? 'no railing' : railing + ' railing'}.</div>`;
+  if (material === 'wood') recs += `<div class="upsell">Upgrade to Composite for low maintenance and higher resale value (+$${Math.round(sqft * 20).toLocaleString()}).</div>`;
+  if (height >= 2) recs += `<div class="upsell">Elevated deck: Stronger footings & posts already factored. Consider cable railing for modern look.</div>`;
+  if (notes.toLowerCase().includes('hot tub')) recs += `<div class="upsell">Hot tub reinforcement detected: Extra structural support recommended (+$1,500–$3,000).</div>`;
+  if (sqft > 250) recs += `<div class="upsell">Large deck: Multi-level design or outdoor kitchen zone can increase project value 20-40%.</div>`;
+  recs += `<div class="upsell">Typical ROI: Well-built decks return 60-80% of investment at resale (2026 data).</div>`;
+
+  document.getElementById('aiRecommendations').innerHTML = recs;
+  document.getElementById('results').classList.add('show');
+  document.getElementById('results').scrollIntoView({ behavior: 'smooth' });
+}
+
+function submitLead() {
+  const name = document.getElementById('name').value;
+  const email = document.getElementById('email').value;
+  const phone = document.getElementById('phone').value;
+  if (!name || !email || !phone) { alert('Please fill name, email, and phone to receive your quote.'); return; }
+  
+  // Simulate lead capture (in production: POST to your CRM / email API / webhook)
+  const lead = {
+    name, email, phone,
+    estimate: document.getElementById('totalPrice').textContent,
+    sqft: document.getElementById('sqft').textContent,
+    timestamp: new Date().toISOString()
+  };
+  console.log('LEAD CAPTURED:', lead);
+  localStorage.setItem('nailedit_lead_' + Date.now(), JSON.stringify(lead));
+  
+  alert(`🎉 ESTIMATE LOCKED!\n\n${name}, your professional quote of ${lead.estimate} has been queued.\n\nWe'll email the full breakdown and call within 24 hours to schedule your free measure.\n\nNailed It Construction — Let's build your dream deck.`);
+  
+  // Optional: redirect or clear
+}
+</script>
+</body>
+</html>
